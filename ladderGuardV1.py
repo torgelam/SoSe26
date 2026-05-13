@@ -14,7 +14,9 @@ buzzer.duty_u16(0)
 # -----------------------------
 vibration = Pin(20, Pin.IN)
 
-# -----------------------------
+
+
+# ---------------------------
 # Button-Setup (Grove Button an D18)
 # Grove Button ist active-high (gedrückt = HIGH) -> PULL_DOWN
 # Falls dein Button active-low ist: Pin.PULL_UP + IRQ_FALLING
