@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1> Neuigkeiten </h1>
+    </head>
+    <body>
+        <p> Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
+        <figure>
+            <img src="">
+            <figcaption> Logo der FH Münster </figcaption>
+
+            <a href = "https://www.fh-muenster.de/"> Und hier gehts zur Website der FH Münster </a>
+                
+        </figure>
+    </body>
+</html>

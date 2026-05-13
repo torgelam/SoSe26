@@ -1,0 +1,1 @@
+- [Grove Shield for Pi Pico v1.0 I2C-Pinbelegung](reference_grove_shield_pico.md) — I2C0 ist auf GP8/GP9 verdrahtet, nicht GP4/GP5.
